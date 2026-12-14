@@ -4,7 +4,7 @@
 // Language: cpp
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/longest-common-prefix/
-// Solved on: 2026-11-29T17:12:03.282Z
+// Solved on: 2026-12-14T04:12:58.744Z
 
 class Solution {
  public:
